@@ -1,0 +1,14 @@
+name: Validate Copilot Fusion — Topology
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    uses: alexandrepedrosaai/Windows-AGI-Mesh/.github/workflows/copilotfusion-directory-validation-suite.yml@2eb524c142404ad6cde854803f653d4447a8704b
+    with:
+      source_ref: 9ea6f8495fdc307280190a7b0c96c167c4ec0315
+      validator_id: copilotfusion-topology
